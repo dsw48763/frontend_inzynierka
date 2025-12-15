@@ -1,0 +1,168 @@
+/* --- Tło strony tylko na logowaniu i rejestracji --- */
+.auth-bg {
+    display: flex;
+    justify-content: center; /* wyśrodkowanie poziome */
+    align-items: center;     /* wyśrodkowanie pionowe */
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+
+    background: 
+        linear-gradient(rgba(0, 13, 107, 0.5), rgba(0, 13, 107, 0.5)),
+        url("../Assets/slider-1.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* --- Kontener logowania --- */
+.container-l {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    background: #ffffff;
+    padding: 40px 30px 60px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* --- Nagłówek formularza --- */
+.header-l {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.text-l {
+    font-size: 40px;
+    font-weight: 700;
+    color: #000d6b;
+}
+
+.underline-l {
+    width: 70px;
+    height: 6px;
+    background: #000d6b;
+    border-radius: 6px;
+}
+
+/* --- Pola input --- */
+.inputs {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input {
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    width: 100%;
+    height: 50px;
+    background: #f2f2f2;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.input:hover {
+    background: #e0e0e0;
+}
+
+.input img {
+    margin-right: 15px;
+    width: 24px;
+    height: 24px;
+}
+
+.input input {
+    flex: 1;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+}
+
+/* --- Zapomniane hasło --- */
+.forgot-password {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #797979;
+    text-align: right;
+}
+
+.forgot-password span {
+    color: #4c00b4;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* --- Przyciski --- */
+.submit-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 20px;
+}
+
+.submit {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    color: #fff;
+    background: #000d6b;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit:hover {
+    background: #1a1aff;
+}
+
+.gray {
+    background: #e0e0e0;
+    color: #676767;
+}
+
+.gray:hover {
+    background: #d6d6d6;
+}
+
+/* --- Komunikat błędu --- */
+.error-message {
+    text-align: center;
+    font-weight: 500;
+    color: #f9a826;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* --- Responsywność --- */
+@media (max-width: 600px) {
+    .container-l {
+        width: 90%;
+        padding: 30px 20px 50px 20px;
+    }
+
+    .text-l {
+        font-size: 32px;
+    }
+
+    .input input {
+        font-size: 14px;
+    }
+
+    .submit {
+        font-size: 14px;
+    }
+}
